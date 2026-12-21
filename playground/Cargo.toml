@@ -8,10 +8,10 @@ description = "Browser-based playground for bird-nix — real Nix evaluation via
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-wasm-bindgen = "=0.2.114"
+wasm-bindgen = "=0.2.130"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-web-sys = { version = "=0.3.91", features = [
+web-sys = { version = "=0.3.107", features = [
   "console",
 ] }
 

@@ -18,7 +18,7 @@ web-sys = { version = "=0.3.91", features = [
 # tvix-eval: the real Nix evaluator, compiled to WASM.
 # no-default-features disables "impure", "arbitrary", "nix_tests".
 # Pin to a known-good commit on the canon branch.
-tvix-eval = { git = "https://github.com/tvlfyi/tvix.git", rev = "1becae0", default-features = false }
+tvix-eval = { git = "https://github.com/tvlfyi/tvix.git", rev = "cdabba28ca9968ed4516a035c03e08b8106f862f", default-features = false }
 bytes = "1"
 
 # Pretty-printing in the browser: the editor's `format` action is the same
